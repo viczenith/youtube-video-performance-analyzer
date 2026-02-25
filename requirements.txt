@@ -1,0 +1,10 @@
+yt-dlp
+opencv-python
+librosa
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+soundfile
+imageio[ffmpeg]

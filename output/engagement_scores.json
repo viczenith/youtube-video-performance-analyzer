@@ -1,0 +1,94 @@
+[
+  {
+    "video_key": "high_1",
+    "title": "Minecraft Speedrunner VS 3 Hunters GRAND FINALE",
+    "channel": "Dream",
+    "classification": "HIGH",
+    "views": 140477701,
+    "overall_score": 95.9,
+    "component_scores": {
+      "Scene Pacing": 90.8,
+      "Motion Energy": 100,
+      "Audio Dynamics": 100,
+      "No Dead Air": 94.5,
+      "Visual Variety": 100
+    },
+    "weights": {
+      "Scene Pacing": 0.3,
+      "Motion Energy": 0.2,
+      "Audio Dynamics": 0.15,
+      "No Dead Air": 0.25,
+      "Visual Variety": 0.1
+    },
+    "grade": "A+"
+  },
+  {
+    "video_key": "high_2",
+    "title": "Minecraft, But Crafts Are Random...",
+    "channel": "PrestonPlayz",
+    "classification": "HIGH",
+    "views": 6659811,
+    "overall_score": 97.9,
+    "component_scores": {
+      "Scene Pacing": 100,
+      "Motion Energy": 89.7,
+      "Audio Dynamics": 100,
+      "No Dead Air": 100,
+      "Visual Variety": 100
+    },
+    "weights": {
+      "Scene Pacing": 0.3,
+      "Motion Energy": 0.2,
+      "Audio Dynamics": 0.15,
+      "No Dead Air": 0.25,
+      "Visual Variety": 0.1
+    },
+    "grade": "A+"
+  },
+  {
+    "video_key": "low_1",
+    "title": "Yet another Minecraft Skybedrock restart",
+    "channel": "Mairondil",
+    "classification": "LOW",
+    "views": 9,
+    "overall_score": 77.9,
+    "component_scores": {
+      "Scene Pacing": 64.4,
+      "Motion Energy": 77.7,
+      "Audio Dynamics": 53.8,
+      "No Dead Air": 100,
+      "Visual Variety": 100
+    },
+    "weights": {
+      "Scene Pacing": 0.3,
+      "Motion Energy": 0.2,
+      "Audio Dynamics": 0.15,
+      "No Dead Air": 0.25,
+      "Visual Variety": 0.1
+    },
+    "grade": "B+"
+  },
+  {
+    "video_key": "low_2",
+    "title": "Minecraft: better minecraft skyblock ep.1",
+    "channel": "sophienix Neuroi",
+    "classification": "LOW",
+    "views": 33,
+    "overall_score": 33.6,
+    "component_scores": {
+      "Scene Pacing": 27.8,
+      "Motion Energy": 37.4,
+      "Audio Dynamics": 51.5,
+      "No Dead Air": 7.4,
+      "Visual Variety": 82.0
+    },
+    "weights": {
+      "Scene Pacing": 0.3,
+      "Motion Energy": 0.2,
+      "Audio Dynamics": 0.15,
+      "No Dead Air": 0.25,
+      "Visual Variety": 0.1
+    },
+    "grade": "F"
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "video_key": "high_1",
+    "title": "Minecraft Speedrunner VS 3 Hunters GRAND FINALE",
+    "channel": "Dream",
+    "classification": "HIGH",
+    "views": 140477701,
+    "likes": 4979041,
+    "like_to_view_ratio": 3.54,
+    "scene": {
+      "scene_changes": 177,
+      "duration_analyzed_sec": 600.0,
+      "scene_changes_per_minute": 17.7,
+      "avg_seconds_between_changes": 3.39
+    },
+    "motion": {
+      "avg_motion": 18.25,
+      "max_motion": 97.04,
+      "motion_std": 14.56,
+      "motion_values": "[1799 values]"
+    },
+    "audio": {
+      "loudness_mean_db": -21.4,
+      "loudness_std_db": 9.03,
+      "loudness_range_db": 80.0,
+      "silence_ratio": 0.0207,
+      "silence_percentage": 2.1,
+      "spectral_centroid_mean": 1770.4,
+      "spectral_centroid_std": 929.7,
+      "rms_values": "[517 values]"
+    },
+    "brightness": {
+      "brightness_mean": 75.27,
+      "brightness_std": 38.37,
+      "brightness_range": 212.14,
+      "brightness_values": "[240 values]"
+    }
+  },
+  {
+    "video_key": "high_2",
+    "title": "Minecraft, But Crafts Are Random...",
+    "channel": "PrestonPlayz",
+    "classification": "HIGH",
+    "views": 6659811,
+    "likes": 101018,
+    "like_to_view_ratio": 1.52,
+    "scene": {
+      "scene_changes": 235,
+      "duration_analyzed_sec": 600.0,
+      "scene_changes_per_minute": 23.5,
+      "avg_seconds_between_changes": 2.55
+    },
+    "motion": {
+      "avg_motion": 16.62,
+      "max_motion": 113.98,
+      "motion_std": 19.82,
+      "motion_values": "[1799 values]"
+    },
+    "audio": {
+      "loudness_mean_db": -11.05,
+      "loudness_std_db": 6.26,
+      "loudness_range_db": 80.0,
+      "silence_ratio": 0.0055,
+      "silence_percentage": 0.6,
+      "spectral_centroid_mean": 2338.4,
+      "spectral_centroid_std": 1073.2,
+      "rms_values": "[517 values]"
+    },
+    "brightness": {
+      "brightness_mean": 86.21,
+      "brightness_std": 21.4,
+      "brightness_range": 180.94,
+      "brightness_values": "[240 values]"
+    }
+  },
+  {
+    "video_key": "low_1",
+    "title": "Yet another Minecraft Skybedrock restart",
+    "channel": "Mairondil",
+    "classification": "LOW",
+    "views": 9,
+    "likes": 0,
+    "like_to_view_ratio": 0.0,
+    "scene": {
+      "scene_changes": 124,
+      "duration_analyzed_sec": 600.0,
+      "scene_changes_per_minute": 12.4,
+      "avg_seconds_between_changes": 4.84
+    },
+    "motion": {
+      "avg_motion": 15.03,
+      "max_motion": 118.94,
+      "motion_std": 12.98,
+      "motion_values": "[1799 values]"
+    },
+    "audio": {
+      "loudness_mean_db": -22.89,
+      "loudness_std_db": 2.69,
+      "loudness_range_db": 80.0,
+      "silence_ratio": 0.0001,
+      "silence_percentage": 0.0,
+      "spectral_centroid_mean": 1327.1,
+      "spectral_centroid_std": 774.2,
+      "rms_values": "[517 values]"
+    },
+    "brightness": {
+      "brightness_mean": 88.73,
+      "brightness_std": 37.58,
+      "brightness_range": 164.2,
+      "brightness_values": "[240 values]"
+    }
+  },
+  {
+    "video_key": "low_2",
+    "title": "Minecraft: better minecraft skyblock ep.1",
+    "channel": "sophienix Neuroi",
+    "classification": "LOW",
+    "views": 33,
+    "likes": 0,
+    "like_to_view_ratio": 0.0,
+    "scene": {
+      "scene_changes": 63,
+      "duration_analyzed_sec": 600.0,
+      "scene_changes_per_minute": 6.3,
+      "avg_seconds_between_changes": 9.52
+    },
+    "motion": {
+      "avg_motion": 9.57,
+      "max_motion": 169.73,
+      "motion_std": 18.14,
+      "motion_values": "[1799 values]"
+    },
+    "audio": {
+      "loudness_mean_db": -41.12,
+      "loudness_std_db": 19.69,
+      "loudness_range_db": 80.0,
+      "silence_ratio": 0.386,
+      "silence_percentage": 38.6,
+      "spectral_centroid_mean": 2431.8,
+      "spectral_centroid_std": 2026.9,
+      "rms_values": "[517 values]"
+    },
+    "brightness": {
+      "brightness_mean": 71.6,
+      "brightness_std": 46.01,
+      "brightness_range": 174.19,
+      "brightness_values": "[240 values]"
+    }
+  }
+]
